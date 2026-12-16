@@ -1,0 +1,21 @@
+{
+  "name": "com.ludograde.vivarist",
+  "version": "0.1.0",
+  "displayName": "Vivarist",
+  "description": "Zero-player game scaffolding: a seeded vivarium interface, a headless runner that simulates thousands of runs and reports win shares, upset rate, run length and lead changes, plus fair odds and a fake-currency pool with bailouts. Part of LudoGrade.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
+    "zero-player",
+    "simulation",
+    "spectator",
+    "autobattler",
+    "streaming",
+    "ludograde"
+  ],
+  "author": {
+    "name": "Antreas Kouloumis",
+    "url": "https://www.antreaskouloumis.com"
+  },
+  "documentationUrl": "https://github.com/AntreasKouloumis/Vivarist"
+}

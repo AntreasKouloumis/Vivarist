@@ -1,0 +1,21 @@
+{
+  "name": "vivarist",
+  "version": "0.1.0",
+  "description": "Designs a zero-player game around a theme, checks with seeded simulations that it is worth watching, and optionally adds a fake-currency betting layer that stays a game. Part of LudoGrade.",
+  "author": {
+    "name": "Antreas Kouloumis",
+    "url": "https://www.antreaskouloumis.com"
+  },
+  "homepage": "https://github.com/AntreasKouloumis/Vivarist",
+  "repository": "https://github.com/AntreasKouloumis/Vivarist",
+  "license": "MIT",
+  "keywords": [
+    "unity",
+    "zero-player",
+    "simulation",
+    "spectator",
+    "autobattler",
+    "streaming",
+    "ludograde"
+  ]
+}
