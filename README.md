@@ -38,6 +38,7 @@ Give your agent a theme, or run `/vivarist` in Claude Code. You get the rules, t
 - [PC Gamer: Salty Bet (2013)](https://www.pcgamer.com/2013/08/25/salty-bet/)
 - [Marbles on Stream on Steam](https://store.steampowered.com/app/1170970/Marbles_on_Stream/)
 - [Johnson and Fort: Match Outcome Uncertainty and Sports Fan Demand (2022)](https://doaj.org/article/59640746c7354ca4a42bf29ffbeaf741)
+- [Twitch: chat and IRC](https://dev.twitch.tv/docs/chat/irc/)
 - [CMS: the Dutch and Belgian positions on loot boxes (2018)](https://cms.law/en/int/publication/loot-boxes-a-treasure-trove-of-gambling-regulatory-issues)
 
 The betting guidance is design practice, not legal advice.

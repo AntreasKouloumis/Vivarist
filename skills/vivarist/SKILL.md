@@ -40,12 +40,12 @@ Tune and run again until the upset rate is in the band and no entrant type wins 
 
 ## Step 4: Add the betting layer, if wanted
 
-Follow [references/betting-safe.md](references/betting-safe.md) without exceptions: currency earned only by playing or watching, never bought, never cashed out or traded, a bailout at zero, cosmetic extras only, no pressure loops. Use pool payouts (the package's `BettingPool`), and set the odds shown to viewers from the simulated win shares (`OddsTable`). Tell the user plainly that this is design guidance and not legal advice, and that they should check with a lawyer before shipping it, especially in the Netherlands and Belgium.
+Follow [references/betting-safe.md](references/betting-safe.md) without exceptions: currency earned only by playing or watching, never bought, never cashed out or traded, a bailout at zero, cosmetic extras only, no pressure loops. Use pool payouts (the package's `BettingPool`), and set the odds shown to viewers from the simulated win shares (`OddsTable`). For a stream, viewers bet from Twitch chat with `!bet <entrant> <amount|all>` and `!balance`: `TwitchChatReader` reads the channel anonymously (read-only, no token) and `ChatBetDesk` places the bets and returns the reply to show on screen. Tell the user plainly that this is design guidance and not legal advice, and that they should check with a lawyer before shipping it, especially in the Netherlands and Belgium.
 
 ## Step 5: Hand off
 
 1. Write the design doc: theme, format, rules, the simulation results with the numbers, the screen layout for readability, and the betting rules if any.
-2. Offer Unity scaffolding with the Vivarist package (`https://github.com/AntreasKouloumis/Vivarist.git?path=/Packages/com.ludograde.vivarist`, after asking): an `IVivarium` implementation of the rules, the `VivariumRunner` for headless simulation, `OddsTable` and `BettingPool`.
+2. Offer Unity scaffolding with the Vivarist package (`https://github.com/AntreasKouloumis/Vivarist.git?path=/Packages/com.ludograde.vivarist`, after asking): an `IVivarium` implementation of the rules, the `VivariumRunner` for headless simulation, `OddsTable` and `BettingPool`, plus `TwitchChatReader` and `ChatBetDesk` for chat betting on a stream.
 3. If the WaterCrack skill is installed, hand it the design with the intended behaviours (watch to the end, bet on reasoned picks, come back for the next run) for the incentive check, including whether the betting layer rewards anything but watching.
 
 ## Limits
