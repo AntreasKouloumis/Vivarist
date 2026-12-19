@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" width="96" alt="Vivarist"></p>
+
 # Vivarist
 
 Designs zero-player games around a theme, with optional fake-currency betting.
